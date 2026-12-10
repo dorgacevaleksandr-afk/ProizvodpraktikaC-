@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "LDEqxnpDyas=",
+  "dgSpecHash": "6UAEsOJEkSI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\koros\\OneDrive\\Рабочий стол\\Типы данных\\Задание 1\\DepositCalculator\\DepositCalculator.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\koros\\OneDrive\\Рабочий стол\\final task\\Задание 1\\DepositCalculator\\DepositCalculator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\koros\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\koros\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\koros\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\koros\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
   "logs": []
 }
