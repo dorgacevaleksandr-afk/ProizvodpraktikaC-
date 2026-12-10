@@ -92,7 +92,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
 
-const API = 'http://localhost:5122/api'
+const API = '/api'
 
 const programs = ref<any[]>([])
 const exercises = ref<any[]>([])
