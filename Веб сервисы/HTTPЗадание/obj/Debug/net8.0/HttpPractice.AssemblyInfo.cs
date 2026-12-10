@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HttpPractice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5734a7c1551a50025cc4c661c55b9b9f63e25100")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+adcd892e3c05b6d33920b5f588de00dfbbe0aa04")]
 [assembly: System.Reflection.AssemblyProductAttribute("HttpPractice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HttpPractice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
