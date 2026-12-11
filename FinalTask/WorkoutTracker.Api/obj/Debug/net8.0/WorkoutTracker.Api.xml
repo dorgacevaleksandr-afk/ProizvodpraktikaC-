@@ -1,0 +1,353 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WorkoutTracker.Api</name>
+    </assembly>
+    <members>
+        <member name="T:WorkoutTracker.Api.Controllers.ActivitiesController">
+            <summary>
+            работа с фактами тренировок
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.#ctor(WorkoutTracker.Api.Services.ActivityService)">
+            <summary>
+            работа с фактами тренировок
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.GetAll">
+            <summary>
+            все активности за все время
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.GetByDate(System.DateOnly)">
+            <summary>
+            активности за конкретный день
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.GetByMonth(System.Int32,System.Int32)">
+            <summary>
+            активности за месяц
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.GetDailySummary(System.DateOnly)">
+            <summary>
+            сводка за день: сумма минут и цвет стикера
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.GetById(System.Int32)">
+            <summary>
+            получить активность по id
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.Create(WorkoutTracker.Api.Dtos.CreateActivityDto)">
+            <summary>
+            создать активность
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.Update(System.Int32,WorkoutTracker.Api.Dtos.UpdateActivityDto)">
+            <summary>
+            обновить активность
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ActivitiesController.Delete(System.Int32)">
+            <summary>
+            удалить активность
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Controllers.ExercisesController">
+            <summary>
+            работа с упражнениями
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ExercisesController.#ctor(WorkoutTracker.Api.Data.AppDbContext)">
+            <summary>
+            работа с упражнениями
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ExercisesController.GetAll">
+            <summary>
+            получить все упражнения
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ExercisesController.GetById(System.Int32)">
+            <summary>
+            получить упражнение по id
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ExercisesController.Create(WorkoutTracker.Api.Dtos.CreateExerciseDto)">
+            <summary>
+            создать упражнение
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ExercisesController.Update(System.Int32,WorkoutTracker.Api.Dtos.UpdateExerciseDto)">
+            <summary>
+            обновить упражнение
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ExercisesController.Delete(System.Int32)">
+            <summary>
+            удалить упражнение
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Controllers.ProgramsController">
+            <summary>
+            работа с тренировочными программами
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ProgramsController.#ctor(WorkoutTracker.Api.Data.AppDbContext)">
+            <summary>
+            работа с тренировочными программами
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ProgramsController.GetAll">
+            <summary>
+            получить все программы
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ProgramsController.GetById(System.Int32)">
+            <summary>
+            получить программу по id
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ProgramsController.Create(WorkoutTracker.Api.Dtos.CreateProgramDto)">
+            <summary>
+            создать программу
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ProgramsController.Update(System.Int32,WorkoutTracker.Api.Dtos.UpdateProgramDto)">
+            <summary>
+            обновить программу
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Controllers.ProgramsController.Delete(System.Int32)">
+            <summary>
+            удалить программу вместе с упражнениями
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Data.AppDbContext">
+            <summary>
+            контекст базы данных
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Data.AppDbContext.#ctor(Microsoft.EntityFrameworkCore.DbContextOptions{WorkoutTracker.Api.Data.AppDbContext})">
+            <summary>
+            контекст базы данных
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.ActivityDto">
+            <summary>
+            активность для отдачи клиенту
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Dtos.ActivityDto.#ctor(System.Int32,System.DateOnly,System.Int32,System.String,System.Int32,System.String,System.Boolean)">
+            <summary>
+            активность для отдачи клиенту
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.CreateActivityDto">
+            <summary>
+            данные для создания активности
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateActivityDto.Date">
+            <summary>
+            дата активности
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateActivityDto.Minutes">
+            <summary>
+            сколько минут
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateActivityDto.Notes">
+            <summary>
+            примечание
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateActivityDto.ExerciseId">
+            <summary>
+            id упражнения
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.UpdateActivityDto">
+            <summary>
+            данные для обновления активности
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.ExerciseDto">
+            <summary>
+            упражнение для отдачи клиенту
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Dtos.ExerciseDto.#ctor(System.Int32,System.String,System.Int32,System.Boolean)">
+            <summary>
+            упражнение для отдачи клиенту
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.CreateExerciseDto">
+            <summary>
+            данные для создания упражнения
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateExerciseDto.Name">
+            <summary>
+            название упражнения
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateExerciseDto.ProgramId">
+            <summary>
+            id программы
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateExerciseDto.IsActive">
+            <summary>
+            активно ли упражнение
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.UpdateExerciseDto">
+            <summary>
+            данные для обновления упражнения
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.ProgramDto">
+            <summary>
+            программа для отдачи клиенту
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Dtos.ProgramDto.#ctor(System.Int32,System.String,System.String,System.Boolean)">
+            <summary>
+            программа для отдачи клиенту
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.CreateProgramDto">
+            <summary>
+            данные для создания программы
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateProgramDto.Name">
+            <summary>
+            название программы
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateProgramDto.Type">
+            <summary>
+            тип программы
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Dtos.CreateProgramDto.IsActive">
+            <summary>
+            активна ли программа
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Dtos.UpdateProgramDto">
+            <summary>
+            данные для обновления программы
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Models.Activity">
+            <summary>
+            факт выполненной тренировки
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.Activity.Date">
+            <summary>
+            дата активности без времени
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.Activity.Minutes">
+            <summary>
+            сколько минут потрачено, от 1 до 1440
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.Activity.Notes">
+            <summary>
+            примечание, например "самочувствие хорошее"
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Models.Exercise">
+            <summary>
+            упражнение из какой-то программы
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.Exercise.Name">
+            <summary>
+            название упражнения, например "Приседания со штангой"
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.Exercise.ProgramId">
+            <summary>
+            id программы, к которой относится упражнение
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.Exercise.IsActive">
+            <summary>
+            активно ли упражнение, можно ли его выбирать
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Models.TrainingProgram">
+            <summary>
+            тренировочная программа пользователя
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.TrainingProgram.Name">
+            <summary>
+            название программы, например "Функциональный тренинг"
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.TrainingProgram.Type">
+            <summary>
+            тип программы: силовая, кардио, растяжка
+            </summary>
+        </member>
+        <member name="P:WorkoutTracker.Api.Models.TrainingProgram.IsActive">
+            <summary>
+            используется ли программа сейчас
+            </summary>
+        </member>
+        <member name="T:WorkoutTracker.Api.Services.ActivityService">
+            <summary>
+            бизнес-логика по активностям
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.#ctor(WorkoutTracker.Api.Data.AppDbContext)">
+            <summary>
+            бизнес-логика по активностям
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.CreateAsync(WorkoutTracker.Api.Dtos.CreateActivityDto)">
+            <summary>
+            создать активность с проверкой суммы минут за день
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.UpdateAsync(System.Int32,WorkoutTracker.Api.Dtos.UpdateActivityDto)">
+            <summary>
+            обновить активность
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.GetByIdAsync(System.Int32)">
+            <summary>
+            получить активность по id
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.GetAllAsync">
+            <summary>
+            все активности за все время
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.GetByDateAsync(System.DateOnly)">
+            <summary>
+            активности за конкретный день
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.GetByMonthAsync(System.Int32,System.Int32)">
+            <summary>
+            активности за месяц
+            </summary>
+        </member>
+        <member name="M:WorkoutTracker.Api.Services.ActivityService.DeleteAsync(System.Int32)">
+            <summary>
+            удалить активность
+            </summary>
+        </member>
+    </members>
+</doc>
